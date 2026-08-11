@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TROCXAV — Achat, vente &amp; troc à Luisant (28)</title>
+<meta name="description" content="TROCXAV, commerce de détail à Luisant en Eure-et-Loir : achat, vente et troc d'articles. Devis gratuit, service local et réactif dans le 28.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#12332e">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "TROCXAV",
+  "description": "Commerce de détail spécialisé dans l'achat, la vente et le troc d'articles à Luisant, en Eure-et-Loir.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Luisant",
+    "postalCode": "28600",
+    "addressRegion": "Eure-et-Loir",
+    "addressCountry": "FR"
+  },
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "Eure-et-Loir (28)"
+  },
+  "email": "contact@trocxav.fr",
+  "priceRange": "€€"
+}
+</script>
+<style>
+  :root {
+    --ink: #172623;
+    --ink-soft: #3d4d49;
+    --paper: #faf9f6;
+    --paper-alt: #f0ede6;
+    --line: #dcd6c9;
+    --brand-1: #12332e;
+    --brand-2: #1f5c4f;
+    --accent: #9c5c19;
+    --accent-ink: #ffffff;
+    --radius: 14px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+  }
+
+  a { color: inherit; }
+
+  img, svg { display: block; }
+
+  .container {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* Header */
+  header.site {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 1.25rem;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    color: var(--brand-1);
+  }
+
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-2));
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+
+  .nav-links a:hover,
+  .nav-links a:focus-visible {
+    color: var(--brand-2);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border: 2px solid transparent;
+    cursor: pointer;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .btn-primary:hover,
+  .btn-primary:focus-visible {
+    background: #7c4a15;
+  }
+
+  .btn-outline {
+    background: transparent;
+    border-color: var(--paper);
+    color: var(--paper);
+  }
+
+  .btn-outline:hover,
+  .btn-outline:focus-visible {
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  .nav .btn-primary {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    background: linear-gradient(160deg, var(--brand-1) 0%, var(--brand-2) 55%, #2a6e5e 100%);
+    color: var(--paper);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 85% 20%, rgba(201, 138, 58, 0.35), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(255, 255, 255, 0.08), transparent 40%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    position: relative;
+    padding: 88px 0 96px;
+    display: grid;
+    gap: 28px;
+    max-width: 720px;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #e7cfa4;
+  }
+
+  .hero h1 {
+    margin: 0;
+    font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+
+  .hero p.lead {
+    margin: 0;
+    font-size: 1.15rem;
+    color: #e7ede9;
+    max-width: 56ch;
+  }
+
+  .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 6px;
+  }
+
+  .hero-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.92rem;
+    color: #cfe0d8;
+  }
+
+  /* Sections */
+  section {
+    padding: 72px 0;
+  }
+
+  .section-head {
+    max-width: 640px;
+    margin: 0 0 40px;
+  }
+
+  .kicker {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brand-2);
+    margin: 0 0 10px;
+  }
+
+  h2 {
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    margin: 0 0 12px;
+    color: var(--brand-1);
+    letter-spacing: -0.01em;
+  }
+
+  .section-head p {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+  }
+
+  /* Services */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .service-card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 28px;
+  }
+
+  .service-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-2));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+  }
+
+  .service-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.15rem;
+    color: var(--ink);
+  }
+
+  .service-card p {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 0.98rem;
+  }
+
+  /* Zone */
+  .zone {
+    background: var(--paper-alt);
+  }
+
+  .zone-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .zone-map {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 32px;
+  }
+
+  .zone-map svg {
+    width: 100%;
+    height: auto;
+  }
+
+  .chip-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .chip {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--brand-1);
+  }
+
+  /* Pourquoi nous */
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .why-card {
+    padding: 24px 0 0;
+    border-top: 3px solid var(--brand-2);
+  }
+
+  .why-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+    color: var(--ink);
+  }
+
+  .why-card p {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 0.98rem;
+  }
+
+  /* Contact */
+  .contact {
+    background: linear-gradient(160deg, var(--brand-1) 0%, var(--brand-2) 100%);
+    color: var(--paper);
+    border-radius: var(--radius);
+    margin: 0 24px;
+    padding: 56px 40px;
+    text-align: center;
+    max-width: 1080px;
+    margin-inline: auto;
+  }
+
+  .contact h2 {
+    color: var(--paper);
+  }
+
+  .contact p {
+    color: #dfeae4;
+    max-width: 52ch;
+    margin: 0 auto 28px;
+    font-size: 1.05rem;
+  }
+
+  .contact-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  /* Footer */
+  footer.site {
+    padding: 32px 0 100px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 0.88rem;
+  }
+
+  footer.site .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  /* Sticky mobile CTA */
+  .sticky-cta {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+    background: var(--brand-1);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.18);
+  }
+
+  .sticky-cta a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background: var(--accent);
+    color: var(--accent-ink);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 999px;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 860px) {
+    .nav-links { display: none; }
+    .zone-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr; }
+    .why-grid { grid-template-columns: 1fr; }
+    .contact { margin: 0 16px; padding: 40px 24px; }
+    .sticky-cta { display: block; }
+    body { padding-bottom: 84px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark" role="img" aria-label="Logo TROCXAV"></span>
+      TROCXAV
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#zone">Zone d'intervention</a></li>
+      <li><a href="#pourquoi">Pourquoi nous</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary" href="mailto:contact@trocxav.fr">Nous contacter</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="eyebrow">Luisant · Eure-et-Loir (28)</span>
+      <h1>TROCXAV, votre commerce de détail de confiance à Luisant</h1>
+      <p class="lead">Achat, vente et troc d'articles au meilleur prix, avec un service local, honnête et réactif. Un devis gratuit, sans engagement, adapté à votre besoin.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="mailto:contact@trocxav.fr">Nous contacter</a>
+        <a class="btn btn-outline" href="#services">Découvrir nos services</a>
+      </div>
+      <p class="hero-note">Devis gratuit sur demande — réponse rapide par e-mail</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Nos services</span>
+        <h2>Une offre pensée pour votre quotidien</h2>
+        <p>Trois services complémentaires pour acheter, vendre ou échanger vos articles en toute confiance.</p>
+      </div>
+      <div class="services-grid">
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 7h18M3 7l2 11a2 2 0 0 0 2 1.7h10A2 2 0 0 0 19 18l2-11M8 7V5a4 4 0 0 1 8 0v2" stroke="#faf9f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Achat &amp; vente d'occasion</h3>
+          <p>Nous achetons et revendons vos articles à un prix juste, avec une estimation transparente et un paiement rapide.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 7h13l-3-3M17 17H4l3 3" stroke="#faf9f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Troc &amp; échange</h3>
+          <p>Échangez vos objets contre d'autres articles selon leur valeur, sans avancer d'argent : une alternative simple et économique.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 11l3 3L22 4M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" stroke="#faf9f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Estimation gratuite</h3>
+          <p>Un conseil personnalisé et une estimation gratuite de vos articles, sans engagement, avant toute décision.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="zone" class="zone">
+    <div class="container zone-grid">
+      <div>
+        <span class="kicker">Zone d'intervention</span>
+        <h2>À votre service à Luisant et dans tout l'Eure-et-Loir</h2>
+        <p>Implantés à Luisant, nous intervenons dans les communes voisines et sur l'ensemble du département (28).</p>
+        <div class="chip-list">
+          <span class="chip">Luisant</span>
+          <span class="chip">Chartres</span>
+          <span class="chip">Lucé</span>
+          <span class="chip">Mainvilliers</span>
+          <span class="chip">Le Coudray</span>
+          <span class="chip">Eure-et-Loir (28)</span>
+        </div>
+      </div>
+      <div class="zone-map">
+        <svg viewBox="0 0 240 200" role="img" aria-label="Illustration de la zone d'intervention en Eure-et-Loir">
+          <defs>
+            <linearGradient id="zoneGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#12332e"/>
+              <stop offset="1" stop-color="#1f5c4f"/>
+            </linearGradient>
+          </defs>
+          <circle cx="120" cy="100" r="90" fill="url(#zoneGrad)" opacity="0.08"/>
+          <circle cx="120" cy="100" r="60" fill="url(#zoneGrad)" opacity="0.16"/>
+          <circle cx="120" cy="100" r="10" fill="#c98a3a"/>
+          <circle cx="120" cy="100" r="10" fill="none" stroke="#c98a3a" stroke-width="2">
+            <animate attributeName="r" values="10;30;10" dur="3s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.8;0;0.8" dur="3s" repeatCount="indefinite"/>
+          </circle>
+          <text x="120" y="130" text-anchor="middle" font-size="12" fill="#12332e" font-family="inherit">Luisant (28)</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="pourquoi">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Pourquoi nous choisir</span>
+        <h2>Un commerce local, simple et réactif</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <h3>Devis gratuit</h3>
+          <p>Une estimation claire et sans engagement, communiquée rapidement par e-mail.</p>
+        </div>
+        <div class="why-card">
+          <h3>Ancrage local</h3>
+          <p>Basés à Luisant, nous connaissons le territoire et ses habitants depuis toujours.</p>
+        </div>
+        <div class="why-card">
+          <h3>Réactivité</h3>
+          <p>Une réponse rapide à chaque demande, pour avancer sans attendre.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Une question, un article à estimer ?</h2>
+      <p>Contactez-nous par e-mail : nous répondons rapidement et proposons un devis gratuit sur demande.</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:contact@trocxav.fr">Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <span>© 2026 TROCXAV — Luisant, Eure-et-Loir (28)</span>
+    <span>Commerce de détail — achat, vente, troc</span>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="mailto:contact@trocxav.fr">Nous contacter — Devis gratuit</a>
+</div>
+
+<script defer>
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      var target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        event.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

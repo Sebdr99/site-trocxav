@@ -1,0 +1,6 @@
+{
+  "headers": [
+    { "source": "/(.*)", "headers": [ { "key": "Cache-Control", "value": "max-age=0" } ] },
+    { "source": "/(.*)\\.(css|js|svg|png|jpg|webp|ico|html)", "headers": [ { "key": "Cache-Control", "value": "max-age=31536000, immutable" } ] }
+  ]
+}
